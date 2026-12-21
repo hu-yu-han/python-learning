@@ -1,0 +1,26 @@
+print(type(666))
+string_type = type("胡宇涵")
+print(string_type)
+name = 111.10
+name_type = type(name)
+print(name_type)
+a = 1
+print(type(a))
+
+int("666")
+str_num = int("666")
+print(type(str_num))
+print(type(str_num), str_num)
+print(int("666"), int("666"))
+print(5 + 1.5)
+float_str = str(5 + 1.5)
+print(type(float_str))
+print(type(float_str) , float_str)
+int("789")
+str_int = int("789")
+print(type(str_int))
+print(type(str_int), str_int)
+
+float_num = float(789)
+print(type(float_num))
+print(type(float_num), float_num)

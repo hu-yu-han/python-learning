@@ -1,0 +1,13 @@
+# Python 虚拟环境与缓存
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# PyCharm 本地配置
+.idea/
+
+# 私人交接文档（不上传至公开仓库）
+交接摘要.md
